@@ -1,0 +1,6 @@
+Add JPG photos here with these names:
+hero.jpg (main photo)
+intro1.jpg intro2.jpg (studio, detail)
+hair.jpg colour.jpg treat.jpg bridal.jpg skin.jpg (services)
+g1.jpg to g5.jpg (gallery)
+t1.jpg t2.jpg t3.jpg (team)
